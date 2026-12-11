@@ -1,0 +1,13 @@
+# data 
+*.zip
+03-otus/
+data/
+*.biom
+
+# virtual environment
+.venv/
+
+# cache
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
