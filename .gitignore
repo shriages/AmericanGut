@@ -3,6 +3,7 @@
 03-otus/
 data/
 *.biom
+reading/
 
 # virtual environment
 .venv/
